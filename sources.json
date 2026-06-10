@@ -1,0 +1,28 @@
+{
+  "version": "6.6",
+  "sources": [
+    {
+      "name": "binout (iam-akuzihs 扩展 BinOutput)",
+      "repo": "https://github.com/iam-akuzihs/binout.git",
+      "ref": "master",
+      "subfolder": "v6.6.0-4d9593eb73",
+      "priority": 1,
+      "copy": ["BinOutput/*"]
+    },
+    {
+      "name": "excel (iam-akuzihs 扩展 Excel + 文本)",
+      "repo": "https://github.com/iam-akuzihs/excel.git",
+      "ref": "master",
+      "subfolder": "v6.6.0-4d9593eb73",
+      "priority": 1,
+      "copy": ["ExcelBinOutput/*", "TextMap/*"]
+    },
+    {
+      "name": "LunaGC-Resources (kitkat033 精简版)",
+      "repo": "https://github.com/kitkat033/LunaGC-Resources.git",
+      "ref": "master",
+      "priority": 3,
+      "copy": ["*"]
+    }
+  ]
+}
